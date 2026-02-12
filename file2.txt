@@ -1,1 +1,2 @@
 New text in second file
+Second change in second file
